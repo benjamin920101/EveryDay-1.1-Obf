@@ -1,0 +1,85 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  com.mojang.blaze3d.systems.RenderSystem
+ *  net.minecraft.class_1291
+ *  net.minecraft.class_1297
+ *  net.minecraft.class_1309
+ *  net.minecraft.class_4184
+ *  net.minecraft.class_638
+ *  net.minecraft.class_6880
+ *  net.minecraft.class_758
+ *  net.minecraft.class_758$class_4596
+ *  org.spongepowered.asm.mixin.Mixin
+ *  org.spongepowered.asm.mixin.injection.At
+ *  org.spongepowered.asm.mixin.injection.Inject
+ *  org.spongepowered.asm.mixin.injection.Redirect
+ *  org.spongepowered.asm.mixin.injection.callback.CallbackInfo
+ *  org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable
+ */
+package dev.luminous.asm;
+
+import com.mojang.blaze3d.systems.RenderSystem;
+import dev.luminous.obf.\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhG;
+import dev.luminous.obf.\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhV;
+import dev.luminous.obf.\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs;
+import java.awt.Color;
+import net.minecraft.class_1291;
+import net.minecraft.class_1297;
+import net.minecraft.class_1309;
+import net.minecraft.class_4184;
+import net.minecraft.class_638;
+import net.minecraft.class_6880;
+import net.minecraft.class_758;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+@Mixin(value={class_758.class})
+public class B {
+    @Redirect(method={"render"}, at=@At(value="INVOKE", target="Lnet/minecraft/entity/LivingEntity;hasStatusEffect(Lnet/minecraft/registry/entry/RegistryEntry;)Z", ordinal=0, remap=false), require=0)
+    private static boolean nightVisionHook(class_1309 instance, class_6880<class_1291> effect) {
+        if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD() && \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fullBright.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxr()) {
+            return true;
+        }
+        return instance.method_6059(effect);
+    }
+
+    @Inject(method={"applyFog"}, at={@At(value="TAIL")})
+    private static void onApplyFog(class_4184 camera, class_758.class_4596 fogType, float viewDistance, boolean thickFog, float tickDelta, CallbackInfo info) {
+        if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD()) {
+            if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fog.booleanValue) {
+                RenderSystem.setShaderFogColor((float)((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fog.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxB().getRed() / 255.0f), (float)((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fog.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxB().getGreen() / 255.0f), (float)((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fog.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxB().getBlue() / 255.0f), (float)((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fog.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxB().getAlpha() / 255.0f));
+            }
+            if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fogDistance.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxr()) {
+                RenderSystem.setShaderFogStart((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fogStart.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbyb());
+                RenderSystem.setShaderFogEnd((float)\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.fogEnd.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbyb());
+            }
+        }
+        if ((\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhG.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD() && \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhG.INSTANCE.fog.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxr() || \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhV.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD()) && fogType == class_758.class_4596.field_20946) {
+            RenderSystem.setShaderFogStart((float)(viewDistance * 4.0f));
+            RenderSystem.setShaderFogEnd((float)(viewDistance * 4.25f));
+        }
+    }
+
+    @Inject(method={"render"}, at={@At(value="HEAD")}, cancellable=true)
+    private static void hookRender(class_4184 camera, float tickDelta, class_638 world, int viewDistance, float skyDarkness, CallbackInfo ci) {
+        if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD() && \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.dimensionColor.booleanValue) {
+            Color color = \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhs.INSTANCE.dimensionColor.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxB();
+            ci.cancel();
+            RenderSystem.clearColor((float)((float)color.getRed() / 255.0f), (float)((float)color.getGreen() / 255.0f), (float)((float)color.getBlue() / 255.0f), (float)0.0f);
+        }
+    }
+
+    @Inject(method={"getFogModifier(Lnet/minecraft/entity/Entity;F)Lnet/minecraft/client/render/BackgroundRenderer$StatusEffectFogModifier;"}, at={@At(value="HEAD")}, cancellable=true)
+    private static void onGetFogModifier(class_1297 entity, float tickDelta, CallbackInfoReturnable<Object> info) {
+        if (\u022b\ufffd\ufffd\u00fb\ufffd\ufffdhG.INSTANCE.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdGD() && \u022b\ufffd\ufffd\u00fb\ufffd\ufffdhG.INSTANCE.blindness.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbxr()) {
+            info.setReturnValue(null);
+        }
+    }
+}
+

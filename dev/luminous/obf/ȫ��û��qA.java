@@ -1,0 +1,165 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package dev.luminous.obf;
+
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ */
+public final class \u022b\ufffd\ufffd\u00fb\ufffd\ufffdqA {
+    public static long const_JOQhhy9ME3jf2F6 = 0x5E50F6B7809A1CD7L ^ 0x107D9C744BEC4D25L;
+    public static int const_Bn8tIBVEIW5e3LT = (int)((long)1162609427 ^ (long)-1007464253);
+    public static int const_OTj0IBrhHAdAqX9 = (int)-1899725038L ^ 0xB5A4351A;
+    public static long const_em8SHVSGxDbLESA = 0x8C19E87500AE77EFL ^ 0xE8941E467E09CE96L;
+    public static long const_rsbgBbQxDbS74jL = 0x8A00B576F838D230L ^ 0x1CE05EA59ED0376L;
+    public static long const_NrTFYAmRUqCbQSV = 0x3B0D0F375FF65A97L ^ 0x23219182CF732F25L;
+    public static int const_WlDOIWLCz719fjG = (int)-947848666L ^ 0x57209350;
+    public static long const_2lQvVb771xHUobo = 0xB7ACD3D6234EC6FFL ^ 0x6A5AE69E14668B40L;
+    public static long const_XGIyJlWL6DHltjW = 0xC08E02BD7B5EBF81L ^ 0x3D4A9E256CC91371L;
+    public static int const_YNVRqG1HVrZGop9 = (int)-1746027967L ^ 0x15D33E7C;
+    public static long const_4xz4m9Rztq2SbNz = 0xB6D9E511448D474AL ^ 0xCF3E96DFC889B8A7L;
+    public static long const_OlK9ixyfWD9egCy = 0x9F38F870B61305B6L ^ 0x60C7078F0E5776D8L;
+    public static long const_P1JR7T0t69FS6Bn = 0x3FA7B2DBD8F7D3AFL ^ 0x3FA7B2DBF29E8345L;
+    public static long const_VQD2ejcPh6VOzf8 = 0xED018EA2AEDB441CL ^ 0xCF1F4F1FD68C7F8L;
+    public static int const_7K796S5g6HLqDtr = (int)((long)-1111822666 ^ (long)1987622695);
+    public static int const_JGa9dlrD24AgUjL = (int)((long)-920701308 ^ (long)1944346910);
+    public static int const_qrlQb6y1T7Ji4CY = (int)2053752318L ^ 0xA0DB96F1;
+    public static double const_7wIbOlVevoC6sq2 = Double.longBitsToDouble(0xE34F7AB7257C6B7EL ^ 0xDCA95034F0B0329CL);
+    public static int const_JUTSTLrLHywafgE = (int)-900010969L ^ 0x6EAE4298;
+    public static int const_6qlGMr51A17jczP = (int)((long)-1568435881 ^ (long)-482096051);
+    public static int const_D07Nw7NgRwDYBJG = (int)((long)1256026278 ^ (long)1196730486);
+    public static int const_rm6ttZIeAfRLB48 = (int)1867713415L ^ 0xA97712F9;
+    public static int const_ikLgvUJnFIh1lfi = (int)-1513099239L ^ 0x995A49E6;
+    public static String const_SyVgbWcyt2xGrQn = \u022b\ufffd\ufffd\u00fb\ufffd\ufffdqA.\u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffddlp("");
+    public static long const_go2SxbY9zbROVQW = 0x5077E11772DCD586L ^ 0x5077E11733C2E3BFL;
+    public static long const_1OpT4vnleBMsBgA = 0x4771FFFD32DFB0C0L ^ 0x529BB96791E05D2DL;
+    public static long const_RVgYNZ31aKNwASK = 0xEC89B06B2C79AC6BL ^ 0x13764F94C742CA9CL;
+    public static int const_SKiH5nSrqLb3VGa = (int)-1573059765L ^ 0x53B24A52;
+    public static int const_nFgyH6A9oBADhdn = (int)((long)1274023646 ^ (long)1116921758);
+    public static int const_8YqFjPQA2GSPAFb = (int)((long)-115925675 ^ (long)-1595489519);
+    public static int const_TdPQSnWnsRI9IOV = (int)((long)-724387758 ^ (long)-694128465);
+    public static int const_TFJwi6F8vTij3dy = (int)((long)42137050 ^ (long)1878330505);
+    public static float const_LAB07May6G9rLaf = Float.intBitsToFloat(0xA262EBE2 ^ 0x9C8D6076);
+    public static long const_VJmcVmOSDW14dlT = 0x3C2D820CC86C2CB8L ^ 0x497F92E76D39248BL;
+    public static int const_drIHAi2yeEFUixO = (int)((long)303252321 ^ (long)-781755427);
+    public static float const_9TknAfkFyOP60T4 = Float.intBitsToFloat(0x1BC2CB35 ^ 0x256692FD);
+    public static int const_FiqA7Nvm7F17yGN = (int)((long)1663510998 ^ (long)-1368806358);
+    public static long const_pg64ZaOhqibYY1o = 0xF92883568BCA9203L ^ 0x637D943F110D37F1L;
+    public static int const_dobu1wSqVQqP9me = (int)-1838021730L ^ 0x5D8BCF40;
+    public static long const_BirRaBNFnnPqN6x = 0xA7A2F42BE808F90AL ^ 0x9628E495B3AD5DADL;
+    public static int const_IsiY2mR2rkK4ANZ = (int)((long)-458747698 ^ (long)101287973);
+    public static long const_996tz6pSfgJSeVb = 0x7D437FE7710EBE55L ^ 0x82BC80189A0553A9L;
+    public static int const_vFD14O5yHsWz7JY = (int)740324243L ^ 0x6320F6A1;
+    public static long const_YTGoG0XBGtTmvyn = 0xBCAE553AE2AF3316L ^ 0xD438CFEF99FE93A1L;
+    public static long const_QmiTrWw9WGhlbOL = 0xD2BC2B8CE0E6F639L ^ 0x958783E936CBC4C0L;
+    public static int const_WNv4iZwDLHggnnI = (int)-1152245896L ^ 0x5C29C311;
+    public static long const_MFJAOWFv96SgyHY = 0x1BCD4D010D3D6008L ^ 0x1BCD4D01317BB888L;
+    public static int const_gMyVV6wE6j3ADi9 = (int)410859064L ^ 0xB486B89E;
+    public static int const_M8qB2J8JIjwI9kp = (int)893035155L ^ 0x306835AE;
+    public static long const_LTrtCp3OtghrI7D = 0x2D9BDE5B54D49EFCL ^ 0xD26421A4E8324CE0L;
+    public static int const_Xy379dg6mdo2Gel = (int)-1242613535L ^ 0x35EAD68C;
+    public static int const_N2W1aBbKlnTiF2z = (int)((long)-2124302071 ^ (long)-1672372167);
+    public static long const_jFtxytD72Ulqi1A = 0x70E578E5B63A5338L ^ 0x84203561DA3535A5L;
+    public static long const_g4zd87JRpNoVL28 = 0x4CEE17D272D271FEL ^ 0x4B1E829384C7A25AL;
+    public static int const_L2oL3IJKSeS7v7v = (int)((long)1863902409 ^ (long)198605439);
+    public static long const_XAWiAQZGSUylSpv = 0x51706B9170F3980FL ^ 0xAE8F946E8016EF24L;
+    public static long const_JW2dzpXCWu26tCS = 0x589A4046ABD7E566L ^ 0xF6A3204BFD2CC48AL;
+    public static int const_Uk4Jg5FMb6wvRFk = (int)1332358660L ^ 0x47E7D908;
+    public static int const_dintqDuLry0qgIc = (int)191898254L ^ 0x16B78C43;
+    public static long const_lia6ae2DYbeJKGN = 0xEBD5AA0A5DA88E90L ^ 0x5F062E46F3DF58E8L;
+    public static long const_ife3pxA1eKuK7lb = 0x44D52341C958D285L ^ 0x491E878363922F7BL;
+    public static int const_SlEdiojDANQ6NFB = (int)((long)284989402 ^ (long)-1008855558);
+    public static long const_Yb9Vskq6YNLuaI7 = 0x84DE0E0C84E2E316L ^ 0x84DE0E0C94A4001FL;
+    public static long const_a8ONaerG2xycBMT = 0xA47907F178C0AC21L ^ 0x5B505D36BD3072AL;
+    public static int const_o6ZF1wB0CVufItH = (int)-1369637616L ^ 0xF934D18B;
+    public static int const_XzILQxw4I5DcBBW = (int)381270945L ^ 0xC98DCBC9;
+    public static long const_Blv9hFQlXRiWO2J = 0xF2D79F1B55E377A7L ^ 0x3247B326CE876D5DL;
+    public static int const_xr8GAge2lgdKgw6 = (int)((long)-1296811309 ^ (long)-1172589342);
+    public static int const_dwsbxiXErywnTpW = (int)-954887956L ^ 0xCF95570F;
+    public static long const_Fw1yMFvaBXcPqr2 = 0x8A1265F6FFF4C460L ^ 0x75ED9A0960CF8251L;
+    public static long const_pgxscsO7BHZ7qIV = 0x70105B2D9A4E69B5L ^ 0x8FEFA4D211898D9FL;
+    public static long const_Zbl3v8r46GllDIw = 0x9AACEDE2AD0F2E36L ^ 0xD655DAB2012B73EFL;
+    public static int const_6b74Gva9luJxr0L = (int)((long)-1828697177 ^ (long)366998996);
+    public static long const_t5bVHLDVWoDulLY = 0xC0C04AB8B62F96ACL ^ 0x34247FF0C5C24D5L;
+    public static long const_48dAnWDuyGGDw64 = 0xF26B973B4CA7DE25L ^ 0x20611270AD7BE940L;
+    public static int const_hy4vRgKhT4ItvQS = (int)((long)820217782 ^ (long)1217599264);
+    public static long const_NNmmbQLaQrDM4tq = 0x886119EA3FC7EB99L ^ 0xB19F834475FDAEBL;
+    public static int const_lLfGHoT4qMIANgK = (int)((long)-1475295212 ^ (long)-149069945);
+    public static int const_gsdyJtjNbi3sFSa = (int)((long)-611127102 ^ (long)-2003676745);
+    public static int const_UGDshBN3B1O6swF = (int)1420889615L ^ 0x25D78373;
+    public static long const_IoY4RSFfj7TvWmj = 0x10C21B640098875EL ^ 0x3DB568CA45B79F6L;
+    public static long const_aqhkQZMbu3NvTtM = 0x8C6E2E15F39C25F8L ^ 0xF23150554D5B7F65L;
+    public static int const_hDEjiSTA9mnIgnH = (int)-1709314753L ^ 0x7F7E0287;
+    public static long const_yvw9yQ11L0ia7bT = 0xC8EDA69F0B0E498AL ^ 0xC8EDA69F36996848L;
+    public static long const_3Xj228bQ381YSNf = 0x60DE4DC4C9429E94L ^ 0x993C1D4ACBE0A1ADL;
+    public static float const_jlNFJHq1j7ENMWe = Float.intBitsToFloat(0x2712754F ^ 0x184C217E);
+    public static long const_YCn7ZYOjg5zWgdB = 0x4C4B3DA411DD06F8L ^ 0xB3B4C25BD6EEA7B0L;
+    public static long const_vwdbFqob4u1lW3A = 0x4753D34C4222F0B5L ^ 0x5DF6CB6EB3D17359L;
+    public static long const_3oNyrFircPZ7VJ5 = 0x429F16F02A1BEC5L ^ 0x686264B56CB6320DL;
+    public static long const_CYGFJ5v2r4kB0Wb = 0x965F6DC05BC6C20BL ^ 0x4D3B146B70F08A56L;
+    public static long const_bPED93tlAY6LTn2 = 0xDF4E35BE1ED9CC71L ^ 0xCC703AE3BFF3D338L;
+    public static int const_y6l1VbS35DLdOxR = (int)451876059L ^ 0xA16AB656;
+    public static long const_gxse4enIQRAe6QU = 0x1BA4D700C8159313L ^ 0x1BA4D700B822FA65L;
+    public static int const_ID1M7hgSSO4oQVq = (int)((long)-1348609649 ^ (long)753654063);
+    public static long const_pVnaMjDTotsh7EH = 0x41C4187EFA0FB04AL ^ 0x41C4187E9E753762L;
+    public static int const_Afr8ZiQxiS3XhJQ = (int)((long)-1870664884 ^ (long)-1761537646);
+    public static long const_kbiALDbQVH5Klsr = 0xC969E563BAF33E3CL ^ 0x55A5B992ED3EDEE6L;
+    public static long const_am9P71suigKFVgf = 0x285E2703774134L ^ 0x391B16F9C3A6C7B1L;
+    public static int const_aXse53pF29rNzUq = (int)((long)297915351 ^ (long)-274841173);
+    public static int const_OAQZ2sXWpFvURt2 = (int)((long)-893248837 ^ (long)-785789303);
+    public static int const_6wiYgOAn8Y7o1rY = (int)1660670170L ^ 0x38F229DC;
+    public static long const_lU9t89Qy9Py3NXe = 0x8611438DFEA784ACL ^ 0x8611438D814BFC33L;
+    public static long const_QxL6lyvCydnmgQ4 = 0x6CBF75BAD4F325F1L ^ 0x43991F8269844379L;
+    public static long const_gwyRLqKT8rlkjBn = 0x5D2313C1556F67C1L ^ 0xFBB6F59BCB154AEFL;
+    public static int const_5JqimYDyMdTaogQ = (int)((long)-2088826496 ^ (long)916652359);
+    public static int const_9b5bYhmUaR8DhWJ = (int)((long)1388315647 ^ (long)-1359954447);
+    public static int const_Ujrp1oTkUfvfe6l = (int)((long)-1240423424 ^ (long)-1523350889);
+    public static long const_GplVtE9GXhQ7Toa = 0xE217C40B3E6A3943L ^ 0xE217C40B1A8B6F95L;
+    public static long const_r1gP7m5iZ7Egaal = 0xB56A2A4EEBDEE77EL ^ 0x419FF3E611881FFL;
+    public static int const_2i7Ddnw5lt94g1q = (int)1349000717L ^ 0x40DC74D5;
+    public static long const_BBUYyL6LwSTSBgx = 0xB13C207864DBA0CFL ^ 0x4EC3DF87DE5BA2B2L;
+    public static long const_IGepuyGO27tAsUv = 0x6020D96749029DAL ^ 0x5C9BCF1A6D42FB95L;
+    public static int const_ncBd4YNA6gf48SF = (int)((long)-930313329 ^ (long)298221971);
+    public static long const_e2t0vrA4MuxbQ2V = 0xB71912F21AF3D1BAL ^ 0xE0131DC50354CD3FL;
+    public static int const_SsZTkYO4rgD1J0A = (int)((long)-924846348 ^ (long)678543291);
+    public static long const_6EyNlBwiFDXZO4Z = 0x4BEBA53940FDA3C2L ^ 0x4BEBA539771E8243L;
+    public static long const_tab7gToNHF4v2xp = 0x90007F3B59D8FEADL ^ 0x35DF4411CC324D1FL;
+    public static int const_loricnOUTkjvYRg = (int)((long)-1067412481 ^ (long)939405325);
+    public static long const_cYmdfb9jf6m7lom = 0xB4754F44BAB461F3L ^ 0xA1B810419708712AL;
+    public static int const_q5CnWaKdbs7Qrm6 = (int)-257581109L ^ 0xFFE0DF2;
+    public static long const_bWA0JN4YUdVvYcd = 0x5407EA5362CBE87CL ^ 0xBE16AB3DC653E333L;
+    public static int const_RB6IjTFifutaVbq = (int)171124007L ^ 0xA8C02D5;
+    public static long const_3jawVdPARnGBLSB = 0x5AC2B45D6045DABEL ^ 0xA53D4BA28A81EE91L;
+    public static int const_g7t5Itk24Jl4Evx = (int)1977470269L ^ 0xC9350CC5;
+    public static int const_khgwo10bwAi6aIn = (int)-1475284501L ^ 0x9797726F;
+    public static long const_gBl3FtQmf6ZvuSd = 0x4C61C71EA904F590L ^ 0xC644AAF69984F4D4L;
+    public static int const_ewNHiTVFGxP1uBN = (int)((long)-813721640 ^ (long)-875705433);
+    public static int const_gZqg0aeuEibR2IO = (int)-2126097762L ^ 0x8C100A0F;
+    public static int const_tlz5aDq0eNYL41I = (int)1677577031L ^ 0xDB837D99;
+    public static int const_Laj87ru7eDFkeke = (int)638667770L ^ 0x83E6DE30;
+    public static int const_NQA9MQJgToQRgzr = (int)-218926409L ^ 0x62040113;
+    public static int const_VDWxlafnbv4ikZS = (int)-2122051784L ^ 0x46F57572;
+    public static int const_QDWYsQdjfgldIyG = (int)-612172464L ^ 0x4D149B1E;
+    public static int const_wWA2twVKqn6HsAY = (int)((long)841085434 ^ (long)951597101);
+    public static int const_kvYZRlQY6YwYyen = (int)((long)835477921 ^ (long)431770065);
+    public static int const_S59wMDTXmDFLae3 = (int)1562428995L ^ 0xD4287294;
+    public static int const_jSebKW2qsCw6I1e = (int)-975225486L ^ 0x13195C0A;
+    public static int const_x4NLBQibwulnVTd = (int)((long)344529323 ^ (long)-779487071);
+    public static int const_7N2iWrYeFn1hAoF = (int)((long)-1436181993 ^ (long)278668011);
+    public static int const_NSW9Dv7dOMBZqZv = (int)((long)1878688373 ^ (long)-116889120);
+    public static int const_DD1yjrgZjFweJV7 = (int)((long)612930036 ^ (long)1632755682);
+    public static int const_NAWDp12FwmAZwq0 = (int)((long)-1923384172 ^ (long)2146570580);
+    public static int const_JYsOFOGbwQSYQnl = (int)((long)1592443380 ^ (long)-1544985154);
+    public static int const_HJgY4NNfBTi7U3a = (int)1937203032L ^ 0x7BF86A95;
+
+    private static /* bridge */ /* synthetic */ String \u022b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffddlp(String string) {
+        StringBuilder stringBuilder = new StringBuilder();
+        int n2 = 0;
+        while (n2 < string.length()) {
+            stringBuilder.append((char)(string.charAt(n2) ^ 0x13E));
+            ++n2;
+        }
+        return stringBuilder.toString();
+    }
+}
+

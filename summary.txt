@@ -1,0 +1,601 @@
+Summary for EveryDay-1.1-Obf.jar
+Decompiled with CFR 0.152
+
+
+dev.luminous.obf.ȫ��û��aA
+----------------------------
+
+<init>(net.minecraft.class_1657 double int int boolean boolean boolean boolean )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ay
+----------------------------
+
+ȫ������dA(net.minecraft.class_1297 )
+  Unable to fully structure code
+ȫ������dG(dev.luminous.obf.ȫ��û��ih )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��bN
+----------------------------
+
+ȫ������mK()
+  Unable to fully structure code
+ȫ������mL()
+  Unable to fully structure code
+ȫ������mM()
+  Unable to fully structure code
+ȫ������mV(java.lang.String )
+  Handled duff style switch with additional control
+ȫ������mX(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��bP
+----------------------------
+
+ȫ������nY(java.lang.Long )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+dev.luminous.obf.ȫ��û��bU
+----------------------------
+
+ȫ������oi(java.lang.String )
+  Unable to fully structure code
+ȫ������ol(java.lang.String )
+  Unable to fully structure code
+ȫ������om(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��bd
+----------------------------
+
+ȫ������eT(java.lang.String )
+  Unable to fully structure code
+ȫ������eU(java.lang.String )
+  Unable to fully structure code
+ȫ������eV(java.lang.String )
+  Unable to fully structure code
+ȫ������eW(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��bm
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+ȫ������gI(java.lang.String )
+  Unable to fully structure code
+ȫ������gJ(java.lang.String )
+  Unable to fully structure code
+ȫ������gL(java.lang.String )
+  Unable to fully structure code
+ȫ������gM(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��bw
+----------------------------
+
+ȫ������iP(float float float float )
+  Unable to fully structure code
+ȫ������iV(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������iW(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������iX(java.lang.String )
+  Handled duff style switch with additional control
+ȫ������iY(java.lang.String )
+  Unable to fully structure code
+ȫ������iZ(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��cB
+----------------------------
+
+ȫ������xf(java.lang.String )
+  Unable to fully structure code
+ȫ������xi(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cD
+----------------------------
+
+ȫ������xy(java.lang.String )
+  Unable to fully structure code
+ȫ������xz(java.lang.String )
+  Unable to fully structure code
+ȫ������xA(java.lang.String )
+  Unable to fully structure code
+ȫ������xB(java.lang.String )
+  Unable to fully structure code
+ȫ������xC(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��cF
+----------------------------
+
+ȫ������xO(java.lang.String )
+  Unable to fully structure code
+ȫ������xP(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cH
+----------------------------
+
+ȫ������yh(java.lang.String )
+  Unable to fully structure code
+ȫ������yi(java.lang.String )
+  Unable to fully structure code
+ȫ������yj(java.lang.String )
+  Unable to fully structure code
+ȫ������yk(java.lang.String )
+  Unable to fully structure code
+ȫ������yl(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cJ
+----------------------------
+
+ȫ������yB(java.lang.String )
+  Unable to fully structure code
+ȫ������yC(java.lang.String )
+  Unable to fully structure code
+ȫ������yD(java.lang.String )
+  Unable to fully structure code
+ȫ������yE(java.lang.String )
+  Unable to fully structure code
+ȫ������yF(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ci
+----------------------------
+
+ȫ������tq(dev.luminous.obf.ȫ��û��e java.lang.Object )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��cp
+----------------------------
+
+ȫ������uf(int java.util.List<java.lang.String> )
+  Unable to fully structure code
+ȫ������us(java.lang.String )
+  Unable to fully structure code
+ȫ������ut(java.lang.String )
+  Unable to fully structure code
+ȫ������uu(java.lang.String )
+  Unable to fully structure code
+ȫ������uw(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cq
+----------------------------
+
+ȫ������ue(java.lang.String[] )
+  Unable to fully structure code
+ȫ������uF(java.lang.String )
+  Handled duff style switch with additional control
+ȫ������uH(java.lang.String )
+  Unable to fully structure code
+ȫ������uI(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��ct
+----------------------------
+
+ȫ������ue(java.lang.String[] )
+  Unable to fully structure code
+ȫ������vi(java.lang.String )
+  Unable to fully structure code
+ȫ������vl(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cu
+----------------------------
+
+ȫ������ue(java.lang.String[] )
+  Unable to fully structure code
+ȫ������uf(int java.util.List<java.lang.String> )
+  Unable to fully structure code
+ȫ������vs(java.lang.String )
+  Unable to fully structure code
+ȫ������vt(java.lang.String )
+  Unable to fully structure code
+ȫ������vu(java.lang.String )
+  Unable to fully structure code
+ȫ������vv(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cw
+----------------------------
+
+ȫ������vV(java.lang.String )
+  Unable to fully structure code
+ȫ������vW(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������vX(java.lang.String )
+  Unable to fully structure code
+ȫ������vY(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������vZ(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��cy
+----------------------------
+
+ȫ������wG(java.lang.String )
+  Unable to fully structure code
+ȫ������wH(java.lang.String )
+  Handled duff style switch with additional control
+ȫ������wI(java.lang.String )
+  Unable to fully structure code
+ȫ������wJ(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��dA
+----------------------------
+
+ȫ������Ml(java.lang.String )
+  Unable to fully structure code
+ȫ������Mm(java.lang.String )
+  Unable to fully structure code
+ȫ������Mn(java.lang.String )
+  Unable to fully structure code
+ȫ������Mo(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��dO
+----------------------------
+
+ȫ������QX(dev.luminous.obf.ȫ��û��ih java.lang.Enum )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��eG
+----------------------------
+
+ȫ������asd(dev.luminous.obf.ȫ��û��eG java.lang.Class )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��eZ
+----------------------------
+
+ȫ������azE(dev.luminous.obf.ȫ��û��ih java.lang.Enum )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��ee
+----------------------------
+
+ȫ������Zj(dev.luminous.obf.ȫ��û��ee java.lang.Class )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��fB
+----------------------------
+
+ȫ������aJo(java.lang.String )
+  Unable to fully structure code
+ȫ������aJq(java.lang.String )
+  Unable to fully structure code
+ȫ������aJr(java.lang.String )
+  Unable to fully structure code
+ȫ������aJs(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��fC
+----------------------------
+
+ȫ������aJu(java.lang.String )
+  Unable to fully structure code
+ȫ������aJv(java.lang.String )
+  Unable to fully structure code
+ȫ������aJw(java.lang.String )
+  Unable to fully structure code
+ȫ������aJx(java.lang.String )
+  Unable to fully structure code
+ȫ������aJy(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��fe
+----------------------------
+
+ȫ������aAT()
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��fg
+----------------------------
+
+ȫ������aBI(java.lang.String )
+  Unable to fully structure code
+ȫ������aBK(java.lang.String )
+  Unable to fully structure code
+ȫ������aBL(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��fw
+----------------------------
+
+ȫ������aGI(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������aGJ(java.lang.String )
+  Unable to fully structure code
+ȫ������aGL(java.lang.String )
+  Unable to fully structure code
+ȫ������aGM(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��gR
+----------------------------
+
+ȫ������bbq(java.lang.String )
+  Unable to fully structure code
+ȫ������bbr(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������bbs(java.lang.String )
+  Unable to fully structure code
+ȫ������bbt(java.lang.String )
+  Unable to fully structure code
+ȫ������bbu(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��gX
+----------------------------
+
+ȫ������bcr(float float )
+  Unable to fully structure code
+ȫ������bcL(dev.luminous.obf.ȫ��û��ih )
+  Ignored method signature, as it can't be verified against descriptor
+ȫ������bcM(dev.luminous.obf.ȫ��û��ih )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��ga
+----------------------------
+
+ȫ������aPJ(java.lang.String )
+  Unable to fully structure code
+ȫ������aPK(java.lang.String )
+  Unable to fully structure code
+ȫ������aPN(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��gm
+----------------------------
+
+ȫ������aTR(java.lang.String )
+  Unable to fully structure code
+ȫ������aTS(java.lang.String )
+  Unable to fully structure code
+ȫ������aTT(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������aTU(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hG
+----------------------------
+
+ȫ������brv(net.minecraft.class_1297 dev.luminous.obf.ȫ��û��c )
+  Unable to fully structure code
+ȫ������brw(dev.luminous.obf.ȫ��û��R )
+  Unable to fully structure code
+ȫ������brx(java.lang.String )
+  Unable to fully structure code
+ȫ������bry(java.lang.String )
+  Unable to fully structure code
+ȫ������brz(java.lang.String )
+  Unable to fully structure code
+ȫ������brA(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hL
+----------------------------
+
+ȫ������bsL(java.lang.String )
+  Unable to fully structure code
+ȫ������bsM(java.lang.String )
+  Unable to fully structure code
+ȫ������bsN(java.lang.String )
+  Unable to fully structure code
+ȫ������bsP(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hR
+----------------------------
+
+ȫ������buu(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hS
+----------------------------
+
+ȫ������buR(dev.luminous.obf.ȫ��û��ci )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��hX
+----------------------------
+
+ȫ������bvP(java.lang.String )
+  Unable to fully structure code
+ȫ������bvQ(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hY
+----------------------------
+
+ȫ������bvW(java.lang.Enum<?> )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ht
+----------------------------
+
+ȫ������bmY(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������bmZ(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������bna(java.lang.String )
+  Unable to fully structure code
+ȫ������bnb(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hy
+----------------------------
+
+ȫ������GR(net.minecraft.class_4587 )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��hz
+----------------------------
+
+ȫ������boR(java.lang.String )
+  Unable to fully structure code
+ȫ������boT(java.lang.String )
+  Unable to fully structure code
+ȫ������boU(java.lang.String )
+  Unable to fully structure code
+ȫ������boV(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��iI
+----------------------------
+
+ȫ������bzL(dev.luminous.obf.ȫ��û��iI java.util.Map java.util.function.Function java.lang.String java.lang.String )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+dev.luminous.obf.ȫ��û��ia
+----------------------------
+
+ȫ������bwg(java.lang.String )
+  Unable to fully structure code
+ȫ������bwh(java.lang.String )
+  Unable to fully structure code
+ȫ������bwj(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ib
+----------------------------
+
+ȫ������bwq(java.lang.String )
+  Unable to fully structure code
+ȫ������bwr(java.lang.String )
+  Unable to fully structure code
+ȫ������bwt(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+ȫ������bwu(java.lang.String )
+  Handled impossible loop by adding 'first' condition
+
+
+dev.luminous.obf.ȫ��û��ic
+----------------------------
+
+ȫ������bwC(java.lang.String )
+  Unable to fully structure code
+ȫ������bwD(java.lang.String )
+  Unable to fully structure code
+ȫ������bwE(java.lang.String )
+  Unable to fully structure code
+ȫ������bwF(java.lang.String )
+  Unable to fully structure code
+ȫ������bwG(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��id
+----------------------------
+
+ȫ������bwO(java.lang.String )
+  Unable to fully structure code
+ȫ������bwP(java.lang.String )
+  Unable to fully structure code
+ȫ������bwQ(java.lang.String )
+  Handled duff style switch with additional control
+ȫ������bwR(java.lang.String )
+  Unable to fully structure code
+ȫ������bwS(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ie
+----------------------------
+
+ȫ������bwZ()
+  Unable to fully structure code
+ȫ������bxg(java.lang.String )
+  Unable to fully structure code
+ȫ������bxh(java.lang.String )
+  Unable to fully structure code
+ȫ������bxi(java.lang.String )
+  Unable to fully structure code
+ȫ������bxj(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ih
+----------------------------
+
+ȫ������bxT(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��ii
+----------------------------
+
+ȫ������byl(java.lang.String )
+  Unable to fully structure code
+ȫ������bym(java.lang.String )
+  Unable to fully structure code
+ȫ������byn(java.lang.String )
+  Unable to fully structure code
+ȫ������byo(java.lang.String )
+  Unable to fully structure code
+
+
+dev.luminous.obf.ȫ��û��l
+----------------------------
+
+ȫ������ak(java.lang.String )
+  Unable to fully structure code
+ȫ������al(java.lang.String )
+  Unable to fully structure code
+ȫ������an(java.lang.String )
+  Unable to fully structure code
